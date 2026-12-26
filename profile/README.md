@@ -45,7 +45,12 @@ One ship, an asteroid field and sentinels on patrol. There is no winning, only l
 Where the 3D one came from: a fast 2D arcade shooter with black holes, aliens and optional multiplayer.<br><br>
 <a href="https://github.com/IzarpixGames/space_race">Code</a>
 </td>
-<td width="50%"></td>
+<td width="50%" valign="top">
+<a href="https://github.com/IzarpixGames/kingsquare"><img src="img/kingsquare.jpg" alt="Kingsquare"></a>
+<h3>Kingsquare</h3>
+Classic chess for four on one cross-shaped board. Play on one screen, online with a link for each player, or against bots.<br><br>
+<a href="https://kingsquare.nicoferretti-2.workers.dev">Play</a> · <a href="https://github.com/IzarpixGames/kingsquare">Code</a>
+</td>
 </tr>
 </table>
 
